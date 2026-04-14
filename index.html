@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Client-Server Simulator</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Client-Server Simulator</h1>
+
+        <div id="simulator">
+            <div class="box" id="client">
+                <h2>Client</h2>
+                <div id="client-log"></div>
+            </div>
+        
+
+            <div id="arrow-area">
+            <div id="arrow"></div>
+            </div>
+
+            <div class="box" id="server">
+            <h2>Server</h2>
+            <div id="server-log"></div>
+            </div>
+        </div>
+        <div id="buttons">
+            <button onclick="sendRequest('GET', '/')">GET /</button>
+            <button onclick="sendRequest('POST', '/login')">POST /login</button>
+            <button onclick="sendRequest('GET', '/secret')">GET /secret</button>
+            <button onclick="clearLogs()">Clear</button>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
